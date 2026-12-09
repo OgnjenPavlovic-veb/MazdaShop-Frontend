@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+.profile_container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.profile_content {
+    background-color: rgba(18, 18, 21, 0.45);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    border: 1px solid rgba(39, 39, 42, 0.6);
+    border-radius: 16px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.profile_content > h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.profile_content > p {
+    color: #a1a1aa;
+    font-size: 15px;
+    margin: -15px 0 5px 0;
+}
+
+.profile_info,
+.order_profile,
+.address_profile,
+.profile_settings {
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.profile_info:hover,
+.order_profile:hover,
+.address_profile:hover,
+.profile_settings:hover {
+    border-color: rgba(230, 0, 18, 0.5);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.profile_info h3,
+.order_profile h3,
+.address_profile h3,
+.profile_settings h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #e60012;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #27272a;
+    padding-bottom: 10px;
+}
+
+.profile_info p,
+.order_profile p,
+.address_profile p,
+.profile_settings p {
+    background-color: #121215;
+    border: 1px solid #27272a;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #a1a1aa;
+    font-weight: 500;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.profile_info p span {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.order_profile p,
+.address_profile p,
+.profile_settings p {
+    color: #a1a1aa;
+    display: block;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+.loading_div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    color: #a1a1aa;
+    gap: 15px;
+}
+
+.loading_spiner {
+    width: 45px;
+    height: 45px;
+    border: 3px solid #27272a;
+    border-top-color: #e60012;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .profile_container {
+        padding: 15px 10px;
+    }
+
+    .profile_content {
+        padding: 20px 15px;
+    }
+}

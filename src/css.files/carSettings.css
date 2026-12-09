@@ -1,0 +1,132 @@
+.car_settings_container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    background: linear-gradient(145deg, #121214, #1a1a1e);
+    border: 1px solid #2a2a30;
+    border-top: 4px solid #e60012;
+    border-radius: 16px;
+    padding: 35px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #f1f1f3;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(230, 0, 18, 0.1);
+}
+
+.admin_tool_list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+.admin_tool_list > h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.admin_tool_list > h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background-color: #e60012;
+    border-radius: 2px;
+}
+
+.settings_wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+.tool_list {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    width: 100%;
+    background-color: #18181b;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #27272a;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+.setting_btn {
+    background-color: #202024;
+    color: #a1a1aa;
+    border: 1px solid #2f2f35;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 150px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.setting_btn:hover {
+    background-color: #27272a;
+    color: #ffffff;
+    border-color: #e60012;
+    transform: translateY(-2px);
+}
+
+.setting_btn.active {
+    background: linear-gradient(135deg, #e60012, #b3000e);
+    color: #ffffff;
+    border-color: #e60012;
+    box-shadow: 0 4px 15px rgba(230, 0, 18, 0.4);
+}
+
+.admin_settings_content {
+    width: 100%;
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 30px;
+    min-height: 500px;
+    box-sizing: border-box;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .car_settings_container {
+        padding: 20px;
+    }
+
+    .tool_list {
+        flex-direction: column;
+    }
+
+    .setting_btn {
+        width: 100%;
+    }
+}

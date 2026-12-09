@@ -1,0 +1,142 @@
+.edit_equipment_form {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    box-sizing: border-box;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.update_equipment_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #27272a;
+    padding-bottom: 15px;
+}
+
+.update_equipment_header > h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.back_equipment_btn {
+    background-color: #202024;
+    color: #ffffff;
+    border: 1px solid #2f2f35;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back_equipment_btn:hover {
+    background-color: #27272a;
+    border-color: #e60012;
+    color: #e60012;
+    transform: translateY(-2px);
+}
+
+.equipment_form {
+    background-color: rgba(230, 0, 18, 0.1);
+    color: #e60012;
+    border: 1px solid rgba(230, 0, 18, 0.3);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.update_equipment_form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.equipment_update_form_label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #a1a1aa;
+}
+
+.equipment_update_form_label > input,
+.equipment_update_form_label > textarea {
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 8px;
+    padding: 14px 16px;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.equipment_update_form_label > input:focus,
+.equipment_update_form_label > textarea:focus {
+    border-color: #e60012;
+    box-shadow: 0 0 12px rgba(230, 0, 18, 0.2);
+    background-color: #1c1c21;
+}
+
+.button_update_equipment_form {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.update_equipment_btn {
+    background: linear-gradient(135deg, #e60012, #b3000e);
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(230, 0, 18, 0.3);
+    width: 100%;
+}
+
+.update_equipment_btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(230, 0, 18, 0.5);
+    background: linear-gradient(135deg, #ff1a2b, #cc0010);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .edit_equipment_form {
+        padding: 0 10px;
+    }
+}

@@ -1,0 +1,716 @@
+* {
+    box-sizing: border-box;
+}
+
+.my_order_details_container {
+    width: 100%;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 85% 8%, rgba(230, 0, 18, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 12% 22%, rgba(195, 204, 218, 0.06) 0%, transparent 38%),
+        linear-gradient(180deg, #0b0b0e 0%, #111116 55%, #0a0a0d 100%);
+    padding: 36px 28px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    animation: orderDetailsFadeIn 0.35s ease-out;
+}
+
+.my_order_details_page {
+    width: 100%;
+    max-width: 1420px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.my_order_details_page > h1 {
+    margin: 0;
+    background: linear-gradient(135deg, rgba(25, 25, 31, 0.98) 0%, rgba(16, 16, 21, 0.99) 100%);
+    border: 1px solid rgba(196, 204, 218, 0.22);
+    border-left: 4px solid #e60012;
+    border-radius: 18px;
+    padding: 20px 26px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #c7cdd8;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 18px;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.my_order_details_page > h1 > span {
+    background: linear-gradient(135deg, #ffffff 0%, #d5dce6 55%, #9aa3b2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 0.7px;
+    word-break: break-word;
+}
+
+.my_order_control {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: linear-gradient(140deg, rgba(22, 22, 28, 0.96) 0%, rgba(15, 15, 19, 0.98) 100%);
+    border: 1px solid rgba(180, 188, 202, 0.16);
+    border-radius: 16px;
+    padding: 14px 20px;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4);
+}
+
+.my_order_back_btn {
+    min-width: 44px;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(205, 214, 226, 0.3);
+    background: linear-gradient(145deg, #1d1d25 0%, #121216 100%);
+    color: #f1f5f9;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    flex-shrink: 0;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    transition: all 0.25s ease;
+}
+
+.my_order_back_btn svg {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    stroke: currentColor;
+    flex-shrink: 0;
+}
+
+.my_order_back_btn:hover {
+    background: linear-gradient(135deg, #e60012 0%, #b3000e 100%);
+    border-color: #ff4d5c;
+    color: #ffffff;
+    box-shadow: 0 0 18px rgba(230, 0, 18, 0.48);
+    transform: translateY(-2px);
+}
+
+.my_order_control > button:not(.my_order_back_btn) {
+    margin-left: auto;
+    padding: 11px 22px;
+    border-radius: 11px;
+    border: 1px solid rgba(230, 0, 18, 0.55);
+    background: linear-gradient(135deg, rgba(230, 0, 18, 0.16) 0%, rgba(140, 0, 12, 0.24) 100%);
+    color: #ff5a66;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    flex-shrink: 0;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+}
+
+.my_order_control > button:not(.my_order_back_btn):hover {
+    background: linear-gradient(135deg, #e60012 0%, #b3000e 100%);
+    border-color: rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+    box-shadow: 0 8px 24px rgba(230, 0, 18, 0.42);
+    transform: translateY(-2px);
+}
+
+.my_order_items_list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.one_item_box {
+    background: linear-gradient(155deg, rgba(23, 23, 29, 0.98) 0%, rgba(15, 15, 19, 0.99) 100%);
+    border: 1px solid rgba(186, 194, 208, 0.18);
+    border-radius: 18px;
+    padding: 18px;
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.one_item_box:hover {
+    border-color: rgba(230, 0, 18, 0.65);
+    transform: translateY(-3px);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.62), 0 0 22px rgba(230, 0, 18, 0.14);
+}
+
+.my_order_details_image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #0e0e12;
+    border: 1px solid rgba(210, 218, 230, 0.24);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.my_order_details_image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.one_item_box:hover .my_order_details_image > img {
+    transform: scale(1.05);
+}
+
+.my_order_item_information {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.my_order_item_information > p {
+    margin: 0;
+    padding: 8px 12px;
+    background-color: #121217;
+    border: 1px solid rgba(180, 188, 202, 0.12);
+    border-left: 2px solid rgba(215, 222, 234, 0.45);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #9ba2b0;
+}
+
+.my_order_item_information > p > span {
+    color: #f1f5f9;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: none;
+    letter-spacing: 0.2px;
+    text-align: right;
+    word-break: break-word;
+}
+
+.my_order_item_information > p:nth-child(2) > span {
+    background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
+}
+
+.my_order_item_information > p:nth-child(3) > span {
+    color: #ff4757;
+    font-weight: 800;
+}
+
+.my_order_customer_information,
+.my_order_pickup_location,
+.my_order_totalprice_status {
+    background: linear-gradient(155deg, rgba(22, 22, 28, 0.98) 0%, rgba(15, 15, 19, 0.99) 100%);
+    border: 1px solid rgba(186, 194, 208, 0.18);
+    border-radius: 18px;
+    padding: 22px 24px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.my_order_customer_information {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.my_order_customer_information > p {
+    margin: 0;
+    background-color: #121217;
+    border: 1px solid rgba(186, 194, 208, 0.14);
+    border-top: 2px solid rgba(210, 218, 230, 0.45);
+    border-radius: 12px;
+    padding: 13px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.65px;
+    color: #9ba2b0;
+}
+
+.my_order_customer_information > p > span {
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: none;
+    letter-spacing: 0.2px;
+    word-break: break-word;
+}
+
+.my_order_pickup_location > p {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;
+    background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 65%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.my_order_pickup_location > p > span {
+    -webkit-text-fill-color: initial;
+    background: none;
+    background-color: #121217;
+    border: 1px solid rgba(186, 194, 208, 0.14);
+    border-left: 3px solid #e60012;
+    border-radius: 11px;
+    padding: 11px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0.2px;
+    color: #e2e8f0;
+    word-break: break-word;
+}
+
+.my_order_pickup_location > p > span:first-of-type {
+    grid-column: 1 / -1;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+    background: linear-gradient(90deg, rgba(230, 0, 18, 0.14) 0%, rgba(18, 18, 23, 0.95) 65%);
+    border-color: rgba(230, 0, 18, 0.42);
+    border-left-width: 3px;
+}
+
+.my_order_totalprice_status {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    border-color: rgba(230, 0, 18, 0.35);
+}
+
+.my_order_totalprice_status > p {
+    margin: 0;
+    background-color: #121217;
+    border: 1px solid rgba(186, 194, 208, 0.16);
+    border-radius: 14px;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: #a8b0be;
+}
+
+.my_order_totalprice_status > p:first-child > span {
+    background: linear-gradient(135deg, #ffffff 0%, #e2e8f0 50%, #cbd5e1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 0.3px;
+}
+
+.my_order_totalprice_status > p:last-child > span {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background-color: rgba(230, 0, 18, 0.16);
+    border: 1px solid rgba(230, 0, 18, 0.55);
+    color: #ff4d5c;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+}
+
+.cancel_order_container {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background: rgba(6, 6, 9, 0.8);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    animation: orderDetailsFadeIn 0.22s ease-out;
+}
+
+.cancel_order_container > button:first-child {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(205, 214, 226, 0.25);
+    background: linear-gradient(145deg, #1b1b22 0%, #121216 100%);
+    color: #e6ebf2;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    cursor: pointer;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    transition: all 0.22s ease;
+}
+
+.cancel_order_container > button:first-child svg {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    stroke: currentColor;
+    flex-shrink: 0;
+}
+
+.cancel_order_container > button:first-child:hover {
+    border-color: rgba(230, 0, 18, 0.65);
+    color: #ffffff;
+    background: #1d1d25;
+}
+
+.cancel_order_form {
+    width: 100%;
+    max-width: 480px;
+    background: linear-gradient(155deg, rgba(24, 24, 30, 0.99) 0%, rgba(15, 15, 19, 0.99) 100%);
+    border: 1px solid rgba(230, 0, 18, 0.55);
+    border-radius: 18px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.78), inset 0 2px 0 #e60012;
+}
+
+.cancel_order_form > label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;
+    background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 75%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.cancel_order_form > label > textarea {
+    -webkit-text-fill-color: initial;
+    background: none;
+    width: 100%;
+    min-height: 115px;
+    resize: vertical;
+    background-color: #111116;
+    border: 1px solid rgba(186, 194, 208, 0.22);
+    border-radius: 12px;
+    padding: 13px 15px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: inherit;
+    line-height: 1.5;
+    outline: none;
+    transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.cancel_order_form > label > textarea::placeholder {
+    color: #6b7280;
+}
+
+.cancel_order_form > label > textarea:focus {
+    background-color: #15151c;
+    border-color: #e60012;
+    box-shadow: 0 0 0 3px rgba(230, 0, 18, 0.18);
+}
+
+.cancel_order_form > button[type="submit"] {
+    width: 100%;
+    padding: 13px 22px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: linear-gradient(135deg, #e60012 0%, #b3000e 100%);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.85px;
+    cursor: pointer;
+    box-shadow: 0 10px 26px rgba(230, 0, 18, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    transition: all 0.22s ease;
+}
+
+.cancel_order_form > button[type="submit"]:hover:not(:disabled) {
+    background: linear-gradient(135deg, #ff1a2d 0%, #cc0010 100%);
+    box-shadow: 0 14px 32px rgba(230, 0, 18, 0.58);
+    transform: translateY(-1px);
+}
+
+.cancel_order_form > button[type="submit"]:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.warning_container {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background: rgba(6, 6, 9, 0.78);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    animation: orderDetailsFadeIn 0.22s ease-out;
+}
+
+.warning_container > h4,
+.warning_container > p,
+.warning_btns {
+    width: 100%;
+    max-width: 480px;
+}
+
+.warning_container > h4 {
+    margin: 0;
+    background: linear-gradient(155deg, #1b1b22 0%, #141419 100%);
+    border: 1px solid rgba(230, 0, 18, 0.55);
+    border-bottom: none;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    padding: 22px 24px 10px;
+    font-size: 19px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 0.3px;
+    box-shadow: inset 0 2px 0 #e60012;
+}
+
+.warning_container > p {
+    margin: 0;
+    background: #141419;
+    border-left: 1px solid rgba(230, 0, 18, 0.55);
+    border-right: 1px solid rgba(230, 0, 18, 0.55);
+    padding: 4px 24px 22px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #a8b0be;
+}
+
+.warning_btns {
+    background: #121216;
+    border: 1px solid rgba(230, 0, 18, 0.55);
+    border-top: 1px solid rgba(186, 194, 208, 0.14);
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+    padding: 16px 24px 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+}
+
+.warning_btns > button {
+    padding: 11px 20px;
+    border-radius: 11px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    cursor: pointer;
+    transition: all 0.22s ease;
+}
+
+.warning_btns > button:first-child {
+    background: linear-gradient(145deg, #1f1f27 0%, #15151b 100%);
+    border: 1px solid rgba(205, 214, 226, 0.3);
+    color: #e6ebf2;
+}
+
+.warning_btns > button:first-child:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+    background: #252530;
+}
+
+.warning_btns > button:last-child {
+    background: linear-gradient(135deg, #e60012 0%, #b3000e 100%);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    box-shadow: 0 8px 22px rgba(230, 0, 18, 0.42);
+}
+
+.warning_btns > button:last-child:hover {
+    background: linear-gradient(135deg, #ff1a2d 0%, #cc0010 100%);
+    transform: translateY(-1px);
+}
+
+.loading_div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 75vh;
+    background-color: #0c0c0f;
+    color: #a1a1aa;
+    gap: 16px;
+}
+
+.loading_spiner {
+    width: 46px;
+    height: 46px;
+    border: 3px solid #27272a;
+    border-top-color: #e60012;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes orderDetailsFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1120px) {
+    .my_order_items_list {
+        grid-template-columns: 1fr;
+    }
+
+    .my_order_customer_information {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .my_order_details_container {
+        padding: 22px 14px 60px;
+    }
+
+    .my_order_details_page {
+        gap: 18px;
+    }
+
+    .my_order_details_page > h1 {
+        padding: 16px 18px;
+        border-radius: 15px;
+        font-size: 19px;
+    }
+
+    .my_order_details_page > h1 > span {
+        font-size: 17px;
+    }
+
+    .my_order_control {
+        padding: 12px 14px;
+        border-radius: 14px;
+    }
+
+    .one_item_box {
+        grid-template-columns: 124px minmax(0, 1fr);
+        gap: 14px;
+        padding: 14px;
+        border-radius: 15px;
+    }
+
+    .my_order_customer_information,
+    .my_order_pickup_location,
+    .my_order_totalprice_status {
+        padding: 16px;
+        border-radius: 15px;
+    }
+
+    .my_order_pickup_location > p,
+    .my_order_totalprice_status {
+        grid-template-columns: 1fr;
+    }
+
+    .my_order_pickup_location > p > span:first-of-type {
+        grid-column: auto;
+    }
+
+    .cancel_order_form {
+        padding: 18px;
+        border-radius: 15px;
+    }
+}
+
+@media (max-width: 520px) {
+    .one_item_box {
+        grid-template-columns: 1fr;
+    }
+
+    .my_order_item_information > p {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .my_order_item_information > p > span {
+        text-align: left;
+    }
+
+    .my_order_totalprice_status > p {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .warning_btns {
+        flex-direction: column-reverse;
+    }
+
+    .warning_btns > button {
+        width: 100%;
+    }
+}

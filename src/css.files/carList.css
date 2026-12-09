@@ -1,0 +1,381 @@
+* {
+    box-sizing: border-box;
+}
+
+.carList_container {
+    width: 100%;
+    display: flex;
+    gap: 30px;
+    box-sizing: border-box;
+    align-items: flex-start;
+}
+
+.carList_header {
+    width: 310px;
+    min-width: 310px;
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.carList_header > h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.carList_header > p {
+    background-color: rgba(230, 0, 18, 0.1);
+    color: #e60012;
+    border: 1px solid rgba(230, 0, 18, 0.3);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.search_div {
+    width: 100%;
+}
+
+.search_div > input {
+    background-color: #202024;
+    border: 1px solid #2f2f35;
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.search_div > input:focus {
+    border-color: #e60012;
+    box-shadow: 0 0 10px rgba(230, 0, 18, 0.2);
+    background-color: #27272a;
+}
+
+.filters_container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.filters_container > h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+    border-bottom: 1px solid #27272a;
+    padding-bottom: 8px;
+}
+
+.selectList_div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #a1a1aa;
+    position: relative;
+}
+
+.selectList_div .react-select__control {
+    background-color: #202024 !important;
+    border: 1px solid #2f2f35 !important;
+    border-radius: 8px !important;
+    min-height: 40px !important;
+    box-shadow: none !important;
+    transition: all 0.3s ease;
+}
+
+.selectList_div .react-select__control:hover {
+    border-color: #3f3f46 !important;
+}
+
+.selectList_div .react-select__control--is-focused {
+    border-color: #e60012 !important;
+    box-shadow: 0 0 8px rgba(230, 0, 18, 0.2) !important;
+    background-color: #27272a !important;
+}
+
+.selectList_div .react-select__menu {
+    background-color: #18181b !important;
+    border: 1px solid #27272a !important;
+    border-radius: 8px !important;
+    overflow: hidden;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    width: 100% !important;
+    z-index: 9999 !important;
+}
+
+.selectList_div .react-select__menu-list {
+    max-height: 220px;
+    scrollbar-width: none;
+}
+
+.selectList_div .react-select__menu-list::-webkit-scrollbar {
+    display: none;
+}
+
+.selectList_div .react-select__option {
+    background-color: #18181b !important;
+    color: #ffffff !important;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.selectList_div .react-select__option--is-focused {
+    background-color: #27272a !important;
+    color: #e60012 !important;
+}
+
+.selectList_div .react-select__option--is-selected {
+    background-color: #e60012 !important;
+    color: #ffffff !important;
+}
+
+.selectList_div .react-select__single-value {
+    color: #ffffff !important;
+    font-size: 13px;
+}
+
+.selectList_div .react-select__placeholder {
+    color: #71717a !important;
+    font-size: 13px;
+}
+
+.selectList_div div[class*="multiValue"] {
+    background-color: #27272a !important;
+    border: 1px solid #3f3f46 !important;
+    border-radius: 6px !important;
+    margin: 3px !important;
+    padding: 2px 4px !important;
+}
+
+.selectList_div div[class*="multiValue"] * {
+    background-color: transparent !important;
+    color: #f4f4f5 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    padding-left: 4px !important;
+    padding-right: 2px !important;
+}
+
+.selectList_div .react-select__multi-value__remove {
+    color: #a1a1aa !important;
+    background-color: transparent !important;
+    border-radius: 0 4px 4px 0 !important;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.selectList_div .react-select__multi-value__remove:hover {
+    background-color: #e60012 !important;
+    color: #ffffff !important;
+}
+
+.car_list_div {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.car_model_cart {
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 20px;
+    align-items: center;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    position: relative;
+    width: 100%;
+}
+
+.car_model_cart:hover {
+    border-color: #e60012;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(230, 0, 18, 0.15);
+}
+
+.car_image_div {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #202024;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #2f2f35;
+}
+
+.car_image_div > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.car_model_cart:hover .car_image_div > img {
+    transform: scale(1.05);
+}
+
+.car_content_right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.car_info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.car_info p {
+    font-size: 13px;
+    color: #a1a1aa;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(39, 39, 42, 0.6);
+    padding-bottom: 4px;
+}
+
+.car_info p:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.car_info p strong {
+    color: #f4f4f5;
+    font-weight: 600;
+}
+
+.car_info p span {
+    color: #ffffff;
+    font-weight: 700;
+    text-align: right;
+    word-break: break-all;
+    max-width: 60%;
+}
+
+.carLis_btns {
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.carLis_btns button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.carLis_btns button:first-child {
+    background-color: #202024;
+    color: #ffffff;
+    border-color: #2f2f35;
+}
+
+.carLis_btns button:first-child:hover {
+    background-color: #27272a;
+    border-color: #ffffff;
+}
+
+.carLis_btns button:last-child {
+    background-color: rgba(230, 0, 18, 0.1);
+    color: #e60012;
+    border-color: rgba(230, 0, 18, 0.3);
+}
+
+.carLis_btns button:last-child:hover {
+    background-color: #e60012;
+    color: #ffffff;
+    border-color: #e60012;
+    box-shadow: 0 0 10px rgba(230, 0, 18, 0.4);
+}
+
+.loading_div_carList {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    color: #a1a1aa;
+    gap: 15px;
+    width: 100%;
+}
+
+.spiner_div {
+    width: 40px;
+    height: 40px;
+    border: 3px solid #27272a;
+    border-top-color: #e60012;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 1500px) {
+    .car_list_div {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .carList_container {
+        flex-direction: column;
+    }
+
+    .carList_header {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .car_list_div {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .car_model_cart {
+        grid-template-columns: 1fr;
+    }
+}

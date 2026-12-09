@@ -1,0 +1,293 @@
+.home_page {
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+.top_side {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+.left_side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    position: sticky;
+    top: 20px;
+}
+
+.custom_section {
+    width: 100%;
+}
+
+.custom_section button {
+    width: 100%;
+    background: linear-gradient(135deg, #e60012, #b3000e);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(230, 0, 18, 0.4);
+}
+
+.custom_section button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(230, 0, 18, 0.6);
+}
+
+.filters_section {
+    background: rgba(20, 20, 20, 0.65);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.filters_section h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 12px;
+}
+
+.filters_section > input {
+    background: rgba(30, 30, 35, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.filters_section > input:focus {
+    border-color: #e60012;
+    box-shadow: 0 0 12px rgba(230, 0, 18, 0.3);
+    background: rgba(40, 40, 45, 0.8);
+}
+
+.select_filters {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.select_filter_input {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #a1a1aa;
+}
+
+.select_filter_input label {
+    color: #a1a1aa;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+
+.select_filter_input .react-select__control {
+    background: rgba(30, 30, 35, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    min-height: 42px !important;
+    height: auto !important;
+    box-shadow: none !important;
+    transition: all 0.3s ease;
+}
+
+.select_filter_input .react-select__control:hover {
+    border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.select_filter_input .react-select__control--is-focused {
+    border-color: #e60012 !important;
+    box-shadow: 0 0 10px rgba(230, 0, 18, 0.3) !important;
+    background: rgba(40, 40, 45, 0.8) !important;
+}
+
+.select_filter_input .react-select__value-container {
+    padding: 4px 8px !important;
+    gap: 4px;
+    flex-wrap: wrap !important;
+}
+
+
+.select_filter_input .react-select__single-value,
+.select_filter_input .react-select__input-container,
+.select_filter_input .react-select__input-container input {
+    color: #ffffff !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+.select_filter_input .react-select__placeholder {
+    color: #71717a !important;
+    font-size: 13px !important;
+}
+
+
+.select_filter_input [class*="multiValue"],
+.select_filter_input .react-select__multi-value {
+    background: rgba(41, 41, 41, 0.25) !important;
+    border: 1px solid rgba(240, 236, 236, 0.5) !important;
+    border-radius: 6px !important;
+    padding: 2px 4px !important;
+    margin: 2px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+}
+
+.select_filter_input [class*="multiValue"] *,
+.select_filter_input .react-select__multi-value__label {
+    color: #ffffff !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+}
+
+.select_filter_input [class*="multiValue"] button,
+.select_filter_input .react-select__multi-value__remove {
+    color: rgba(255, 255, 255, 0.8) !important;
+    background: transparent !important;
+    border-radius: 0 4px 4px 0 !important;
+    cursor: pointer;
+    padding: 0 4px !important;
+    transition: all 0.2s ease;
+}
+
+.select_filter_input [class*="multiValue"] button:hover,
+.select_filter_input .react-select__multi-value__remove:hover {
+    background: #e60012 !important;
+    color: #ffffff !important;
+}
+
+.select_filter_input [class*="multiValue"] button svg,
+.select_filter_input .react-select__multi-value__remove svg {
+    fill: #ffffff !important;
+}
+
+
+.select_filter_input .react-select__menu {
+    background: rgba(20, 20, 20, 0.95) !important;
+    backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 8px !important;
+    overflow: hidden;
+    z-index: 9999 !important;
+}
+
+.select_filter_input .react-select__option {
+    background: transparent !important;
+    color: #ffffff !important;
+    cursor: pointer;
+    font-size: 13px !important;
+}
+
+.select_filter_input .react-select__option--is-focused {
+    background: rgba(230, 0, 18, 0.2) !important;
+    color: #ffffff !important;
+}
+
+.select_filter_input .react-select__option--is-selected {
+    background: #e60012 !important;
+    color: #ffffff !important;
+}
+
+
+.right_side {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background: rgba(20, 20, 20, 0.65);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 24px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    gap: 30px;
+}
+
+.Recommended_cars {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.Recommended_cars h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.recommend_cars_list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.cars_list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+@media (max-width: 1200px) {
+    .recommend_cars_list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .home_page {
+        grid-template-columns: 1fr;
+    }
+
+    .left_side {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .recommend_cars_list {
+        grid-template-columns: 1fr;
+    }
+}

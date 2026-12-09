@@ -1,0 +1,537 @@
+.createCarModel_container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 2rem;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+
+.createCarModel_header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-bottom: 2px solid rgba(230, 0, 18, 0.3);
+  padding-bottom: 1rem;
+}
+
+.createCarModel_header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0;
+  color: #ffffff;
+}
+
+.error_createCareForm_msg {
+  color: #ff4d4d;
+  font-size: 0.9rem;
+  margin: 0;
+  background: rgba(255, 77, 77, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border-left: 3px solid #ff4d4d;
+}
+
+.createCarModel_form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.car_form_div_1 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.car_form_div_1 label,
+.description_div label,
+.car_form_div_2 label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #a0a0a0;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.car_form_div_1 input{
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background: rgba(20, 20, 20, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+
+.car_form_div_1 input:focus {
+  border-color: #e60012;
+  box-shadow: 0 0 12px rgba(230, 0, 18, 0.3);
+  background: rgba(30, 30, 30, 0.9);
+}
+
+.description_div textarea {
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 8px;
+    padding: 14px 16px;
+    color: #ffffff;
+    font-size: 15px;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    transition: all 0.3s ease;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 120px;
+    max-height: 300px;
+    resize: none;
+    scrollbar-width: none;
+}
+
+.description_div textarea::-webkit-scrollbar {
+    display: none;
+}
+
+.description_div textarea:focus {
+    border-color: #e60012;
+    box-shadow: 0 0 0 3px rgba(230, 0, 18, 0.2);
+    background-color: #202024;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.car_form_div_2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.select_div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+div[class*="-control"] {
+  background-color: rgba(20, 20, 20, 0.7) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 8px !important;
+  min-height: 45px !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+div[class*="-control"]:hover {
+  border-color: rgba(230, 0, 18, 0.5) !important;
+}
+
+div[class*="-control--is-focused"] {
+  border-color: #e60012 !important;
+  box-shadow: 0 0 12px rgba(230, 0, 18, 0.3) !important;
+}
+
+div[class*="-ValueContainer"] {
+  padding: 2px 12px !important;
+}
+
+div[class*="-singleValue"],
+div[class*="-placeholder"],
+div[class*="-Input"] {
+  color: #ffffff !important;
+  font-size: 0.95rem !important;
+}
+
+div[class*="-placeholder"] {
+  color: #777777 !important;
+}
+
+div[class*="-menu"] {
+  background-color: #141414 !important;
+  border: 1px solid rgba(230, 0, 18, 0.3) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8) !important;
+  overflow: hidden !important;
+  z-index: 100 !important;
+}
+
+div[class*="-option"] {
+  background-color: transparent !important;
+  color: #cccccc !important;
+  padding: 10px 14px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+div[class*="-option"]:hover,
+div[class*="-option--is-focused"] {
+  background-color: rgba(230, 0, 18, 0.15) !important;
+  color: #ffffff !important;
+  border-left: 3px solid #e60012 !important;
+}
+
+div[class*="-option--is-selected"] {
+  background-color: #e60012 !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+div[class*="-indicatorSeparator"] {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+svg {
+  fill: #a0a0a0 !important;
+  transition: fill 0.2s ease !important;
+}
+
+div[class*="-control"]:hover svg {
+  fill: #e60012 !important;
+}
+
+.car_form_div_3 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background: rgba(18, 18, 18, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 1.8rem;
+  position: relative;
+}
+
+.car_form_div_3::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, #e60012 0%, transparent 100%);
+}
+
+.car_images_div {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 100%;
+}
+
+.gallery_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gallery_header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.gallery_header p {
+  margin: 0.2rem 0 0 0;
+  font-size: 0.85rem;
+  color: #a0a0a0;
+}
+
+.gallery_header span {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: #e60012;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(230, 0, 18, 0.4);
+}
+
+.image_upload_area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+  width: 100%;
+  border: 2px dashed rgba(230, 0, 18, 0.4);
+  border-radius: 10px;
+  background: rgba(20, 20, 20, 0.4);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  gap: 0.4rem;
+  box-sizing: border-box;
+}
+
+.image_upload_area:hover {
+  border-color: #e60012;
+  background: rgba(230, 0, 18, 0.08);
+  box-shadow: 0 0 15px rgba(230, 0, 18, 0.15);
+}
+
+.upload_icon {
+  font-size: 1.8rem;
+  color: #e60012;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.image_upload_area strong {
+  font-size: 0.9rem;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.image_error {
+  color: #ff4d4d;
+  font-size: 0.85rem;
+  margin: 0;
+  text-align: center;
+}
+
+.image_gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.main_image_preview {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  aspect-ratio: 16 / 9;
+  background: #080808;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+}
+
+.main_image_preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery_arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(10, 10, 10, 0.7);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  z-index: 2;
+  backdrop-filter: blur(4px);
+}
+
+.gallery_arrow:hover {
+  background: #e60012;
+  border-color: #e60012;
+  box-shadow: 0 0 12px rgba(230, 0, 18, 0.5);
+}
+
+.gallery_arrow_left {
+  left: 1rem;
+}
+
+.gallery_arrow_right {
+  right: 1rem;
+}
+
+.image_counter {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #ffffff;
+  border: 1px solid rgba(230, 0, 18, 0.4);
+  backdrop-filter: blur(4px);
+}
+
+.image_thumbnails {
+  display: flex;
+  justify-content: center;
+  gap: 0.85rem;
+  overflow-x: auto;
+  padding: 0.5rem 0;
+  width: 100%;
+  max-width: 650px;
+}
+
+.image_thumbnails::-webkit-scrollbar {
+  height: 5px;
+}
+
+.image_thumbnails::-webkit-scrollbar-thumb {
+  background: rgba(230, 0, 18, 0.4);
+  border-radius: 3px;
+}
+
+.image_thumbnail {
+  position: relative;
+  min-width: 85px;
+  width: 85px;
+  height: 55px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+  background: #000000;
+}
+
+.image_thumbnail.active {
+  border-color: #e60012;
+  box-shadow: 0 0 12px rgba(230, 0, 18, 0.5);
+  transform: translateY(-2px);
+}
+
+.thumbnail_select {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.thumbnail_select img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.remove_image_button {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  background: rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.remove_image_button:hover {
+  background: #e60012;
+  border-color: #e60012;
+}
+
+.createCar_btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 0.9rem 2rem;
+  background-color: #e60012;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(230, 0, 18, 0.4);
+}
+
+.createCar_btn:hover {
+  background-color: #ff1a2b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(230, 0, 18, 0.6);
+}
+
+.loading_div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 1.5rem;
+  width: 100%;
+  color: #ffffff;
+}
+
+.loading_spiner {
+  width: 50px;
+  height: 50px;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  border-top-color: #e60012;
+  animation: spin 0.8s linear infinite;
+  box-shadow: 0 0 15px rgba(230, 0, 18, 0.3);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .createCarModel_container {
+    gap: 1.5rem;
+  }
+
+  .car_form_div_1,
+  .car_form_div_2 {
+    grid-template-columns: 1fr;
+  }
+
+  .main_image_preview {
+    max-width: 100%;
+  }
+
+  .image_thumbnails {
+    justify-content: flex-start;
+  }
+
+  .createCar_btn {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,120 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+.category_container {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    height: 100%;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+.category_search_header {
+    width: 280px;
+    min-width: 280px;
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.category_search_header > h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.category_search_header > input {
+    background-color: #202024;
+    border: 1px solid #2f2f35;
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.category_search_header > input:focus {
+    border-color: #e60012;
+    box-shadow: 0 0 10px rgba(230, 0, 18, 0.2);
+    background-color: #27272a;
+}
+
+.category_btns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.setting_btn_category {
+    background-color: #202024;
+    color: #a1a1aa;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #2f2f35;
+    transition: all 0.3s ease;
+    display: block;
+    text-align: left;
+}
+
+.setting_btn_category:hover {
+    background-color: #27272a;
+    color: #ffffff;
+    border-color: #3f3f46;
+}
+
+.setting_btn_category.active {
+    background: linear-gradient(135deg, #e60012, #b3000e);
+    color: #ffffff;
+    border-color: #e60012;
+    box-shadow: 0 4px 15px rgba(230, 0, 18, 0.3);
+}
+
+.category_content {
+    flex: 1;
+    background-color: #121215;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 30px;
+    min-height: 500px;
+    box-sizing: border-box;
+    width: 100%;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@media (max-width: 900px) {
+    .category_container {
+        flex-direction: column;
+    }
+
+    .category_search_header {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .category_btns {
+        flex-direction: row;
+    }
+
+    .setting_btn_category {
+        flex: 1;
+        text-align: center;
+    }
+}

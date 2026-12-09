@@ -1,0 +1,178 @@
+.edit_hero_section_container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.edit_hero_section_container h2, 
+.edit_hero_section_container h3 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.add_hero_form {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    padding: 20px;
+    border-radius: 10px;
+    flex-wrap: wrap;
+}
+
+.file_input_wrapper {
+    flex: 1;
+    min-width: 250px;
+}
+
+.file_custom_label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #202024;
+    border: 1px solid #2f2f35;
+    color: #a1a1aa;
+    padding: 12px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.file_custom_label:hover {
+    border-color: #e60012;
+    color: #ffffff;
+    background-color: #27272a;
+}
+
+.hero_preview_container {
+    width: 80px;
+    height: 45px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #3f3f46;
+}
+
+.hero_preview_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.add_hero_submit_btn {
+    background: linear-gradient(135deg, #e60012, #b3000e);
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.add_hero_submit_btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(230, 0, 18, 0.4);
+}
+
+.add_hero_submit_btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.divider {
+    height: 1px;
+    background-color: #27272a;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.hero_Images_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.image_hero_box {
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.image_hero_box:hover {
+    border-color: #e60012;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.image_index_badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    backdrop-filter: blur(4px);
+    z-index: 2;
+}
+
+.image_hero_box img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background-color: #202024;
+}
+
+.image_hero_actions {
+    padding: 12px;
+    display: flex;
+    justify-content: flex-end;
+    background-color: #18181b;
+}
+
+.delete_hero_btn {
+    background-color: rgba(230, 0, 18, 0.1);
+    color: #e60012;
+    border: 1px solid rgba(230, 0, 18, 0.3);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+}
+
+.delete_hero_btn:hover {
+    background-color: #e60012;
+    color: #ffffff;
+    border-color: #e60012;
+}
+
+.no_images_text {
+    color: #71717a;
+    font-size: 14px;
+}
